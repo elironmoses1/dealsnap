@@ -2,12 +2,18 @@ name: Post next product to Telegram
 
 on:
   schedule:
-    - cron: "0 8 * * *"
-    - cron: "0 17 * * *"
+    # כל חצי שעה מ-12:00 עד 21:00 שעון ישראל (חורף, UTC+2) = 10:00-19:00 UTC
+    # בשעון קיץ (UTC+3) צריך להזיז שעה אחורה: 9:00-18:00 UTC
+    - cron: "0,30 10-18 * * *"
+    - cron: "0 19 * * *"
   workflow_dispatch:
 
 permissions:
   contents: write
+
+concurrency:
+  group: post-next-product
+  cancel-in-progress: false
 
 jobs:
   post:
