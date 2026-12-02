@@ -60,6 +60,13 @@ def main():
         return
     # טוקן משתמש-מערכת: מבקשים ממנו טוקן של הדף עצמו
     pg = call(PAGE_ID, {"fields": "access_token", "access_token": token}, method="GET")
+    if "access_token" not in pg:
+        print("לא התקבל טוקן דף. תשובה:", json.dumps({k: v for k, v in pg.items() if k != "access_token"}, ensure_ascii=False))
+        acc = call("me/accounts", {"access_token": token}, method="GET")
+        print("me/accounts:", json.dumps({"keys": list(acc.keys()), "pages": [(d.get("id"), d.get("name")) for d in acc.get("data", [])], "error": acc.get("error")}, ensure_ascii=False))
+        for d in acc.get("data", []):
+            if d.get("id") == PAGE_ID and d.get("access_token"):
+                pg = {"access_token": d["access_token"]}
     page_token = pg.get("access_token", token)
     res = call(f"{PAGE_ID}/photos", {"url": url, "caption": caption, "access_token": page_token})
     if "id" not in res and "post_id" not in res:
