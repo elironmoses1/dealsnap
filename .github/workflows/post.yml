@@ -3,13 +3,15 @@ name: Post next product to Telegram
 on:
   schedule:
     # ראשון עד חמישי (0-4), בלי שישי ושבת.
-    # שעון ישראל בחורף (UTC+2): 12:00, 14:30, 17:00, 19:30, 21:00
-    # בשעון קיץ (UTC+3) צריך להזיז שעה אחורה (9:00, 11:30, 14:00, 16:30, 18:00 UTC)
-    - cron: "0 10 * * 0-4"
-    - cron: "30 12 * * 0-4"
-    - cron: "0 15 * * 0-4"
-    - cron: "30 17 * * 0-4"
-    - cron: "0 19 * * 0-4"
+    # GitHub מאחר הרצות מתוזמנות (עד כשעתיים), לכן מפעילים כ-2 שעות לפני שעת הפרסום
+    # (בדקות "לא עגולות" כדי להימנע מעומס), ו-wait_until.py ממתין עד השעה המדויקת.
+    # שעות פרסום בשעון ישראל בחורף (UTC+2): 12:00, 14:30, 17:00, 19:30, 21:00
+    # בשעון קיץ (UTC+3) מזיזים הכול שעה אחורה, גם כאן וגם ב-TARGETS בקובץ wait_until.py
+    - cron: "7 8 * * 0-4"
+    - cron: "37 10 * * 0-4"
+    - cron: "7 13 * * 0-4"
+    - cron: "37 15 * * 0-4"
+    - cron: "7 17 * * 0-4"
   workflow_dispatch:
 
 permissions:
@@ -22,8 +24,13 @@ concurrency:
 jobs:
   post:
     runs-on: ubuntu-latest
+    timeout-minutes: 240
     steps:
       - uses: actions/checkout@v4
+      - name: Wait for exact posting time
+        env:
+          SCHEDULE: ${{ github.event.schedule }}
+        run: python3 wait_until.py
       - name: Post next product
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
