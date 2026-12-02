@@ -8,7 +8,7 @@ HERE = Path(__file__).parent
 REPO_RAW = "https://raw.githubusercontent.com/elironmoses1/dealsnap/main/"
 GRAPH = "https://graph.facebook.com/v21.0"
 DISCLOSURE = "פוסט שיווקי – הקישור הוא קישור שותפים 🙏"
-HASHTAGS = "#DealSnapIL #דילים #מציאות #אליאקספרס #קניות"
+HASHTAGS = "#DealSnapIL #דילים #מציאות #קניות"
 
 
 def build_caption(p):
