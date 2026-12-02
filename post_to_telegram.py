@@ -101,6 +101,7 @@ def main():
         if res.get("ok") and next_idx is not None:
             state["posted"].append(next_idx)
             state_file.write_text(json.dumps(state))
+            (HERE / "last_index.txt").write_text(str(next_idx))
         elif not res.get("ok"):
             sys.exit(1)
         time.sleep(args.delay)
