@@ -46,13 +46,33 @@ jobs:
           git add state.json images/ig || true
           git diff --cached --quiet || (git commit -m "update state" && git push)
       - name: Post to Instagram
+        id: ig
         continue-on-error: true
         env:
           INSTAGRAM_ACCESS_TOKEN: ${{ secrets.INSTAGRAM_ACCESS_TOKEN }}
           IG_USER_ID: "17841470374990686"
         run: python3 post_to_instagram.py
       - name: Post to Facebook
+        id: fb
         continue-on-error: true
         env:
           FACEBOOK_PAGE_TOKEN: ${{ secrets.FACEBOOK_PAGE_TOKEN }}
         run: python3 post_to_facebook.py
+      - name: Alert on failure
+        if: ${{ always() && (job.status == 'failure' || steps.ig.outcome == 'failure' || steps.fb.outcome == 'failure') }}
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          ALERT_CHAT_ID: ${{ secrets.ALERT_CHAT_ID }}
+          JOB_STATUS: ${{ job.status }}
+          IG_OUT: ${{ steps.ig.outcome }}
+          FB_OUT: ${{ steps.fb.outcome }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: python3 alert.py
+      - name: Alert when queue is almost empty
+        # רק בהרצה האחרונה ביום (בשעון קיץ - לעדכן את המחרוזת יחד עם שאר ה-cron)
+        if: ${{ github.event.schedule == '7 17 * * 0-4' }}
+        continue-on-error: true
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          ALERT_CHAT_ID: ${{ secrets.ALERT_CHAT_ID }}
+        run: python3 alert.py --queue
