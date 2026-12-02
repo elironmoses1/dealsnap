@@ -44,3 +44,8 @@ jobs:
           INSTAGRAM_ACCESS_TOKEN: ${{ secrets.INSTAGRAM_ACCESS_TOKEN }}
           IG_USER_ID: "17841470374990686"
         run: python3 post_to_instagram.py
+      - name: Post to Facebook
+        continue-on-error: true
+        env:
+          FACEBOOK_PAGE_TOKEN: ${{ secrets.FACEBOOK_PAGE_TOKEN }}
+        run: python3 post_to_facebook.py

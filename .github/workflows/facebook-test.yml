@@ -1,0 +1,16 @@
+name: Facebook test post
+on:
+  workflow_dispatch:
+    inputs:
+      index:
+        description: "מספר מוצר (מתחיל מ-0)"
+        default: "3"
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Post to Facebook
+        env:
+          FACEBOOK_PAGE_TOKEN: ${{ secrets.FACEBOOK_PAGE_TOKEN }}
+        run: python3 post_to_facebook.py --only ${{ github.event.inputs.index }}
