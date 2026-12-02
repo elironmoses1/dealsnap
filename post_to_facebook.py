@@ -7,7 +7,7 @@ from pathlib import Path
 HERE = Path(__file__).parent
 REPO_RAW = "https://raw.githubusercontent.com/elironmoses1/dealsnap/main/"
 GRAPH = "https://graph.facebook.com/v21.0"
-PAGE_ID = "61567481968681"
+PAGE_ID = "443023252231109"
 DISCLOSURE = "פוסט שיווקי – הקישור הוא קישור שותפים 🙏"
 
 
