@@ -1,0 +1,17 @@
+name: Instagram test post
+on:
+  workflow_dispatch:
+    inputs:
+      index:
+        description: "מספר מוצר (מתחיל מ-0)"
+        default: "3"
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Post to Instagram
+        env:
+          INSTAGRAM_ACCESS_TOKEN: ${{ secrets.INSTAGRAM_ACCESS_TOKEN }}
+          IG_USER_ID: "17841470374990686"
+        run: python3 post_to_instagram.py --only ${{ github.event.inputs.index }}
