@@ -21,12 +21,14 @@ def send(text):
         print("שליחת ההתראה נכשלה:", e)
 
 
-if "--queue" in sys.argv:
+if "--test" in sys.argv:
+    send("✅ DealSnap: בדיקת התראות עובדת. תקבל כאן הודעה רק אם משהו נכשל או שהתור כמעט נגמר.")
+elif "--queue" in sys.argv:
     products = json.loads((HERE / "products.json").read_text(encoding="utf-8"))
     posted = json.loads((HERE / "state.json").read_text())["posted"]
     left = len(products) - len(posted)
     if left <= 2:
-        send(f"📦 DealSnap: נשארו {left} מוצרים בתור. שלח עוד מוצרים (קישור, שם ותמונה) כדי שהפרסום ימשיך.")
+        send(f"📦 DealSnap: נשארו {left} מוצרים בתור. בקש ממני להכין את רשימת השבוע הבא לאישור.")
 else:
     problems = []
     if os.environ.get("JOB_STATUS") == "failure":
