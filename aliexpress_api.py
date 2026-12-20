@@ -6,8 +6,8 @@ GATEWAY = "https://api-sg.aliexpress.com/sync"
 
 
 def call(method, **params):
-    key = os.environ["ALIEXPRESS_APP_KEY"]
-    secret = os.environ["ALIEXPRESS_APP_SECRET"]
+    key = os.environ["ALIEXPRESS_APP_KEY"].strip()
+    secret = os.environ["ALIEXPRESS_APP_SECRET"].strip()
     p = {
         "app_key": key,
         "timestamp": str(int(time.time() * 1000)),
@@ -42,3 +42,5 @@ if __name__ == "__main__":
     kw = sys.argv[1] if len(sys.argv) > 1 else "baby bottle drying rack"
     res = search(kw)
     print(json.dumps(res, ensure_ascii=False, indent=2)[:4000])
+    k = os.environ["ALIEXPRESS_APP_KEY"]; sc = os.environ["ALIEXPRESS_APP_SECRET"]
+    print("key len", len(k), len(k.strip()), "secret len", len(sc), len(sc.strip()))
