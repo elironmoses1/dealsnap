@@ -1,0 +1,15 @@
+name: Fetch product images
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install requests
+      - run: python fetch_images.py
+      - run: |
+          git config user.name "dealsnap-bot"; git config user.email "bot@users.noreply.github.com"
+          git add images/week1; git commit -m "Fetch week1 images" || true; git push
