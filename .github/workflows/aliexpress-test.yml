@@ -1,0 +1,18 @@
+name: AliExpress API test
+on:
+  workflow_dispatch:
+    inputs:
+      keywords:
+        default: "baby bottle drying rack"
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install requests
+      - name: Query affiliate API
+        env:
+          ALIEXPRESS_APP_KEY: ${{ secrets.ALIEXPRESS_APP_KEY }}
+          ALIEXPRESS_APP_SECRET: ${{ secrets.ALIEXPRESS_APP_SECRET }}
+          ALIEXPRESS_TRACKING_ID: ${{ secrets.ALIEXPRESS_TRACKING_ID }}
+        run: python aliexpress_api.py "${{ github.event.inputs.keywords }}"
