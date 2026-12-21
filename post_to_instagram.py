@@ -15,7 +15,8 @@ def build_caption(p):
     lines = [f"{p['emoji']}✨ {p['title']} ✨{p['emoji']}", ""]
     lines += [f"✅ {b}" for b in p["bullets"]]
     lines += ["", f"🛒 להזמנה (להעתיק לדפדפן):\n{p['link']}", "",
-              "📲 עוד דילים בטלגרם: t.me/DealSnap1IL", "", DISCLOSURE, HASHTAGS]
+              "📲 טלגרם: t.me/DealSnap1IL",
+              "📘 פייסבוק: facebook.com/profile.php?id=61567481968681", "", DISCLOSURE, HASHTAGS]
     return "\n".join(lines)
 
 

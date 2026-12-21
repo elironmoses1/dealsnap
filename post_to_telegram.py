@@ -24,9 +24,9 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 
 FOOTER_LINKS = [
-    ("📲 לקבוצת הטלגרם", "https://t.me/DealSnap1IL"),
-    ("📘 לדף הפייסבוק", "https://www.facebook.com/profile.php?id=61567481968681"),
-    ("📸 לעמוד האינסטגרם", "https://www.instagram.com/dealsnapil/"),
+    ("📲 טלגרם", "https://t.me/DealSnap1IL"),
+    ("📘 פייסבוק", "https://www.facebook.com/profile.php?id=61567481968681"),
+    ("📸 אינסטגרם", "https://www.instagram.com/dealsnapil/"),
 ]
 # שורת גילוי נאות לטלגרם. ריק = ללא שורה (ההחלטה שלך).
 DISCLOSURE = ""
