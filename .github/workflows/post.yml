@@ -58,14 +58,31 @@ jobs:
         env:
           FACEBOOK_PAGE_TOKEN: ${{ secrets.FACEBOOK_PAGE_TOKEN }}
         run: python3 post_to_facebook.py
+      - name: Daily reel (17:00 post only)
+        id: reel
+        if: ${{ github.event.schedule == '7 13 * * 0-4' }}
+        continue-on-error: true
+        env:
+          INSTAGRAM_ACCESS_TOKEN: ${{ secrets.INSTAGRAM_ACCESS_TOKEN }}
+          IG_USER_ID: "17841470374990686"
+          FACEBOOK_PAGE_TOKEN: ${{ secrets.FACEBOOK_PAGE_TOKEN }}
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core libfribidi0 libraqm0 >/dev/null
+          pip install pillow -q
+          python3 post_reel.py --make-only
+          git add reels
+          git diff --cached --quiet || (git commit -m "reel" && git pull --rebase -q && git push)
+          sleep 15
+          python3 post_reel.py
       - name: Alert on failure
-        if: ${{ always() && (job.status == 'failure' || steps.ig.outcome == 'failure' || steps.fb.outcome == 'failure') }}
+        if: ${{ always() && (job.status == 'failure' || steps.ig.outcome == 'failure' || steps.fb.outcome == 'failure' || steps.reel.outcome == 'failure') }}
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           ALERT_CHAT_ID: ${{ secrets.ALERT_CHAT_ID }}
           JOB_STATUS: ${{ job.status }}
           IG_OUT: ${{ steps.ig.outcome }}
           FB_OUT: ${{ steps.fb.outcome }}
+          REEL_OUT: ${{ steps.reel.outcome }}
           RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
         run: python3 alert.py
       - name: Alert when queue is almost empty

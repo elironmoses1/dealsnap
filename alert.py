@@ -37,5 +37,7 @@ else:
         problems.append("הפרסום באינסטגרם")
     if os.environ.get("FB_OUT") == "failure":
         problems.append("הפרסום בפייסבוק")
+    if os.environ.get("REEL_OUT") == "failure":
+        problems.append("הריל היומי")
     if problems:
         send("⚠️ DealSnap: נכשל " + ", ".join(problems) + ".\nפרטים: " + os.environ.get("RUN_URL", ""))
