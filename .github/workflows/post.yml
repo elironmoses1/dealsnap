@@ -58,9 +58,9 @@ jobs:
         env:
           FACEBOOK_PAGE_TOKEN: ${{ secrets.FACEBOOK_PAGE_TOKEN }}
         run: python3 post_to_facebook.py
-      - name: Daily reel (17:00 post only)
+      - name: Daily reel (19:30 post only)
         id: reel
-        if: ${{ github.event.schedule == '7 13 * * 0-4' }}
+        if: ${{ github.event.schedule == '37 15 * * 0-4' }}
         continue-on-error: true
         env:
           INSTAGRAM_ACCESS_TOKEN: ${{ secrets.INSTAGRAM_ACCESS_TOKEN }}
