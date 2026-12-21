@@ -1,67 +1,101 @@
 #!/usr/bin/env python3
-"""Make a 1080x1920 reel (mp4, silent) from a product dict in products.json.
-usage: python3 make_reel.py INDEX [out.mp4]"""
-import json, subprocess, sys, tempfile, os
+"""Reel generator v2 (1080x1920, silent mp4) from products.json.
+usage: python3 make_reel.py INDEX [out.mp4] [--cta "text"]"""
+import json, math, subprocess, sys, tempfile
 from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont
 
 HERE = Path(__file__).resolve().parent
 W, H, DUR = 1080, 1920, 12
-FONT = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
-RED, YEL, WHITE = (220, 40, 40), (255, 196, 0), (255, 255, 255)
+FB = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
+YEL, RED, WHITE, BLACK = (255, 214, 0), (230, 30, 50), (255, 255, 255), (15, 15, 15)
+PILLS = [(255, 70, 90), (255, 140, 0), (120, 70, 230)]
 
 
-def font(n): return ImageFont.truetype(FONT, n)
+def font(n): return ImageFont.truetype(FB, n)
+
+
+def tl(d, t, f): return d.textlength(t, font=f, direction="rtl", language="he")
 
 
 def wrap(d, text, f, maxw):
-    words, lines, cur = text.split(), [], ""
-    for w in words:
+    lines, cur = [], ""
+    for w in text.split():
         t = (cur + " " + w).strip()
-        if d.textlength(t, font=f, direction="rtl", language="he") <= maxw: cur = t
+        if tl(d, t, f) <= maxw: cur = t
         else: lines.append(cur); cur = w
-    if cur: lines.append(cur)
-    return lines
+    return lines + ([cur] if cur else [])
 
 
-def text_layer(lines_text, f, fill, box_fill, y, pad=28, maxw=940):
-    im = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
-    lines = []
-    for t in lines_text: lines += wrap(d, t, f, maxw)
-    lh = int(f.size * 1.35); h = lh * len(lines) + pad * 2
-    d.rounded_rectangle((W // 2 - maxw // 2 - pad, y, W // 2 + maxw // 2 + pad, y + h), 28, fill=box_fill)
+def canvas(): return Image.new("RGBA", (W, H), (0, 0, 0, 0))
+
+
+def hook():
+    im = canvas(); d = ImageDraw.Draw(im); cx, cy, R1, R2 = 150, 160, 110, 82
+    pts = [(cx + (R1 if i % 2 == 0 else R2) * math.cos(math.pi * i / 12 - math.pi / 2),
+            cy + (R1 if i % 2 == 0 else R2) * math.sin(math.pi * i / 12 - math.pi / 2)) for i in range(24)]
+    d.polygon(pts, fill=RED, outline=WHITE, width=8)
+    d.text((cx, cy - 20), "דיל", font=font(50), fill=YEL, anchor="mm", stroke_width=5, stroke_fill=BLACK, direction="rtl", language="he")
+    d.text((cx, cy + 26), "חם!", font=font(50), fill=WHITE, anchor="mm", stroke_width=5, stroke_fill=BLACK, direction="rtl", language="he")
+    return im
+
+
+def title(text):
+    im = canvas(); d = ImageDraw.Draw(im); f = font(92)
+    lines = wrap(d, text, f, 960); y0 = 345
     for i, l in enumerate(lines):
-        d.text((W // 2, y + pad + i * lh + lh // 2), l, font=f, fill=fill, anchor="mm", direction="rtl", language="he")
-    return im, h
+        d.text((W // 2, y0 + i * 118), l, font=f, fill=YEL, anchor="mm", stroke_width=10, stroke_fill=BLACK, direction="rtl", language="he")
+    return im
+
+
+def pill(text, color, y):
+    im = canvas(); d = ImageDraw.Draw(im); f = font(54); h = 112
+    d.rounded_rectangle((50, y + 8, W - 50, y + h + 8), 56, fill=BLACK)
+    d.rounded_rectangle((50, y, W - 50, y + h), 56, fill=color, outline=WHITE, width=6)
+    cx, cy = W - 120, y + h // 2
+    d.ellipse((cx - 36, cy - 36, cx + 36, cy + 36), fill=WHITE)
+    d.line((cx - 17, cy + 2, cx - 4, cy + 16, cx + 19, cy - 14), fill=color, width=11, joint="curve")
+    d.text((W // 2 - 40, cy), text, font=f, fill=WHITE, anchor="mm", stroke_width=4, stroke_fill=BLACK, direction="rtl", language="he")
+    return im
+
+
+def cta(text, y):
+    im = canvas(); d = ImageDraw.Draw(im); f = font(60); h = 130
+    d.rounded_rectangle((50, y + 10, W - 50, y + h + 10), 70, fill=BLACK)
+    d.rounded_rectangle((50, y, W - 50, y + h), 70, fill=YEL, outline=WHITE, width=6)
+    d.text((W // 2, y + h // 2), text, font=f, fill=BLACK, anchor="mm", direction="rtl", language="he")
+    return im
 
 
 def main():
-    idx = int(sys.argv[1]); out = Path(sys.argv[2] if len(sys.argv) > 2 else f"reel_{idx}.mp4")
+    a = sys.argv[1:]
+    cta_text = "הקישור בכיתוב 👇".replace(" 👇", "")
+    if "--cta" in a:
+        i = a.index("--cta"); cta_text = a[i + 1]; del a[i:i + 2]
+    idx = int(a[0]); out = Path(a[1] if len(a) > 1 else f"reel_{idx}.mp4")
     p = json.loads((HERE / "products.json").read_text(encoding="utf-8"))[idx]
     tmp = Path(tempfile.mkdtemp())
-    title, _ = text_layer([f"{p['emoji']} {p['title']}" if False else p["title"]], font(64), WHITE, RED + (235,), 130)
-    title.save(tmp / "title.png")
+    layers = [("hook", hook(), 0.2, "y"), ("title", title(p["title"]), 0.8, "x")]
     for i, b in enumerate(p["bullets"][:3]):
-        im, _ = text_layer(["✓ " + b if False else b], font(50), (30, 30, 30), (255, 255, 255, 240), 1270 + i * 135)
-        im.save(tmp / f"b{i}.png")
-    cta, _ = text_layer(["הקישור בביו ובתגובות 👇" if False else "הקישור בביו ובתגובות"], font(56), (30, 30, 30), YEL + (255,), 1700)
-    cta.save(tmp / "cta.png")
-    img = HERE / p["image"]
-    fc = (
-        f"[0:v]scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},boxblur=40:5,eq=brightness=-0.12[bg];"
-        f"[0:v]scale=940:940:force_original_aspect_ratio=decrease,zoompan=z='min(zoom+0.0006,1.12)':d={DUR*25}:s=940x940:fps=25[fg];"
-        f"[bg][fg]overlay=(W-w)/2:300[v0];"
-        f"[v0][1:v]overlay=0:0[v1];"
-        f"[2:v]format=rgba,fade=t=in:st=2:d=0.5:alpha=1[b0];[3:v]format=rgba,fade=t=in:st=4:d=0.5:alpha=1[b1];"
-        f"[4:v]format=rgba,fade=t=in:st=6:d=0.5:alpha=1[b2];[5:v]format=rgba,fade=t=in:st=8.5:d=0.5:alpha=1[c];"
-        f"[v1][b0]overlay=0:0[v2];[v2][b1]overlay=0:0[v3];[v3][b2]overlay=0:0[v4];[v4][c]overlay=0:0,format=yuv420p[vout]"
-    )
-    cmd = ["ffmpeg", "-y", "-loglevel", "error", "-loop", "1", "-t", str(DUR), "-framerate", "25", "-i", str(img)]
-    for n in ["title.png", "b0.png", "b1.png", "b2.png", "cta.png"]:
-        cmd += ["-loop", "1", "-t", str(DUR), "-framerate", "25", "-i", str(tmp / n)]
+        layers.append((f"b{i}", pill(b, PILLS[i], 1235 + i * 125), 2.5 + 1.5 * i, "x"))
+    layers.append(("cta", cta(cta_text, 1610), 7.5, "x"))
+    cmd = ["ffmpeg", "-y", "-loglevel", "error", "-loop", "1", "-t", str(DUR), "-framerate", "25", "-i", str(HERE / p["image"])]
+    for n, im, t, k in layers:
+        im.save(tmp / f"{n}.png"); cmd += ["-loop", "1", "-t", str(DUR), "-framerate", "25", "-i", str(tmp / f"{n}.png")]
+    fc = (f"[0:v]scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},boxblur=45:5,eq=brightness=-0.25:saturation=1.4[bg];"
+          f"[0:v]scale=660:660:force_original_aspect_ratio=decrease,zoompan=z='min(zoom+0.0006,1.10)':d={DUR*25}:s=660x660:fps=25[fg];"
+          f"[bg][fg]overlay=(W-w)/2:545[v0]")
+    prev = "v0"
+    for i, (n, im, t, k) in enumerate(layers):
+        if k == "x":
+            pos = f"x='if(lt(t,{t}),{W},max(0,{W}-(t-{t})*6000))':y=0"
+        else:
+            pos = f"x=0:y='if(lt(t,{t}),-400,min(0,-400+(t-{t})*3000))'"
+        fc += f";[{i+1}:v]format=rgba[l{i}];[{prev}][l{i}]overlay={pos}:eof_action=pass[o{i}]"
+        prev = f"o{i}"
+    fc += f";[{prev}]format=yuv420p[vout]"
     cmd += ["-filter_complex", fc, "-map", "[vout]", "-c:v", "libx264", "-preset", "veryfast", "-crf", "24", "-r", "25", "-t", str(DUR), str(out)]
-    subprocess.run(cmd, check=True)
-    print("ok", out, out.stat().st_size // 1024, "KB")
+    subprocess.run(cmd, check=True); print("ok", out, out.stat().st_size // 1024, "KB")
 
 
 if __name__ == "__main__":
