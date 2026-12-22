@@ -1,7 +1,10 @@
 import json, os, time
+from pathlib import Path
 from aliexpress_api import call
-cands = {f"images/week1/{x['id']}.jpg": x['id'] for x in json.load(open("weekly_candidates.json"))}
-prods = json.load(open("week1_products.json"))
+import sys
+SRC = sys.argv[1] if len(sys.argv) > 1 else "week1_products.json"
+prods = json.load(open(SRC))
+cands = {p["image"]: Path(p["image"]).stem for p in prods}
 tid = os.environ.get("ALIEXPRESS_TRACKING_ID", "").strip() or "default"
 ok = 0
 for p in prods:
@@ -17,5 +20,5 @@ for p in prods:
         p["link"] = link; ok += 1
     except Exception:
         print("fail", pid, str(r)[:300])
-json.dump(prods, open("week1_products.json", "w"), ensure_ascii=False, indent=1)
+json.dump(prods, open(SRC, "w"), ensure_ascii=False, indent=1)
 print("shortened", ok, "of", len(prods), "sample:", prods[0]["link"][:80], len(prods[0]["link"]))
