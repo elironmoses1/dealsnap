@@ -1,6 +1,11 @@
 name: Fetch product images
 on:
   workflow_dispatch:
+    inputs:
+      src:
+        default: weekly_candidates.json
+      dst:
+        default: images/week1
 permissions:
   contents: write
 jobs:
@@ -9,7 +14,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: pip install requests
-      - run: python fetch_images.py
+      - run: python fetch_images.py ${{ github.event.inputs.src }} ${{ github.event.inputs.dst }}
       - run: |
           git config user.name "dealsnap-bot"; git config user.email "bot@users.noreply.github.com"
-          git add images/week1; git commit -m "Fetch week1 images" || true; git push
+          git add images; git commit -m "Fetch week1 images" || true; git push
