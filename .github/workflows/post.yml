@@ -67,7 +67,7 @@ jobs:
           IG_USER_ID: "17841470374990686"
           FACEBOOK_PAGE_TOKEN: ${{ secrets.FACEBOOK_PAGE_TOKEN }}
         run: |
-          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core libfribidi0 libraqm0 >/dev/null
+          export DEBIAN_FRONTEND=noninteractive NEEDRESTART_MODE=a; sudo -E apt-get update -qq && sudo -E apt-get install -y -qq -o Dpkg::Options::=--force-confold ffmpeg fonts-dejavu-core libfribidi0 libraqm0 >/dev/null
           pip install pillow -q
           python3 post_reel.py --make-only
           git add reels
