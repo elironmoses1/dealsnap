@@ -1,398 +1,673 @@
 [
-  {
-    "emoji": "🚗",
-    "title": "מגש אוכל ושתייה לרכב",
-    "bullets": [
-      "מגש נייד עם מקום לכוס",
-      "זרוע מתכווננת שמתחברת למחזיק הכוסות ברכב",
-      "כולל מחזיק צד, נוח לנסיעות ולארוחה בדרך"
-    ],
-    "link": "https://s.click.aliexpress.com/e/_c3OCvInb",
-    "image": "images/car_tray.png"
-  },
-  {
-    "emoji": "🧽",
-    "title": "ספוג קסם לניקוי אבנית מזכוכית – 10 יחידות",
-    "bullets": [
-      "מסיר אבנית וכתמי מים מדלתות מקלחת וחלונות",
-      "מתאים לחדר האמבטיה ולבית",
-      "לשימוש חוזר, וכולל 10 ספוגים בחבילה"
-    ],
-    "link": "https://s.click.aliexpress.com/e/_c3jAotw5",
-    "image": "images/limescale_sponge.png"
-  },
-  {
-    "emoji": "🧺",
-    "title": "מגש איסוף מים למכונת כביסה",
-    "bullets": [
-      "אוסף את המים בזמן ניקוי מסנן המכונה, בלי הצפה",
-      "מתאים גם לניקוי מוך וחפצים זרים מהמסנן",
-      "פתרון פשוט וחכם לחדר הכביסה"
-    ],
-    "link": "https://s.click.aliexpress.com/e/_c3hkat4v",
-    "image": "images/washer_tray.png"
-  },
-  {
-    "emoji": "🧅",
-    "title": "קוצץ מזון ידני לירקות, בצל ושום",
-    "bullets": [
-      "קוצץ ירקות, בצל, שום, תבלינים ואגוזים בקלות",
-      "הפעלה ידנית במשיכה, בלי חשמל",
-      "קערה שקופה, נוחה לשימוש ולניקוי"
-    ],
-    "link": "https://s.click.aliexpress.com/e/_c3miGCDX",
-    "image": "images/manual_chopper.png"
-  },
-  {
-    "emoji": "🧢",
-    "title": "מסגרת הגנה לכביסת כובעים – נגד עיוותים",
-    "bullets": [
-      "שומרת על צורת הכובע במכונת הכביסה",
-      "כולל שקית רשת לכביסה עדינה",
-      "חזקה ועמידה, מתאימה לכובעי מצחייה"
-    ],
-    "link": "https://s.click.aliexpress.com/e/_c34ODMsz",
-    "image": "images/cap_washer.png"
-  },
-  {
-    "emoji": "🧽",
-    "title": "ספוג לח להסרת אבק – לבית ולרכב",
-    "bullets": [
-      "מנקה אבק מחלונות, משטחים, מטבח ורכב",
-      "ספוג רך בצבעים שונים, אפשר לבחור כמות",
-      "שוטפים ומשתמשים שוב ושוב"
-    ],
-    "link": "https://s.click.aliexpress.com/e/_c3ravMFT",
-    "image": "images/duster_sponge.png"
-  },
-  {
-    "emoji": "🛸",
-    "title": "כדור צלחת מעופפת משנה צורה",
-    "bullets": [
-      "נדרכים עם הרגל – והצלחת קופצת ומשתנה לכדור",
-      "משחק אינטראקטיבי להורים וילדים",
-      "מתאים למשחק בחוץ, בגינה ובפארק"
-    ],
-    "link": "https://s.click.aliexpress.com/e/_c3WRdXY1",
-    "image": "images/flying_disc_ball.png"
-  },
-  {
-    "emoji": "🎯",
-    "title": "משחק אתגר מקלות נופלים לילדים",
-    "bullets": [
-      "תופסים את המקל לפני שהוא נופל – מאמן תגובה ומהירות ידיים",
-      "משחק אינטראקטיבי להורה וילד",
-      "צעצוע חינוכי ומהנה לבית"
-    ],
-    "link": "https://s.click.aliexpress.com/e/_c3IQXa6D",
-    "image": "images/falling_sticks.png"
-  },
-  {
-    "emoji": "🍼",
-    "title": "משאבת חלב ניידת ללא ידיים",
-    "bullets": [
-      "שקטה, קלת משקל ונוחה לשימוש",
-      "תצוגת לד, 4 מצבים ו-36 רמות עוצמה",
-      "ללא צורך בידיים – אפשר להמשיך בשגרה"
-    ],
-    "link": "https://s.click.aliexpress.com/e/_c3nyiv7X",
-    "image": "images/breast_pump.png"
-  },
-  {
-    "emoji": "🍼",
-    "title": "מתלה לייבוש בקבוקי תינוקות רב שכבתי",
-    "bullets": [
-      "קיבולת גדולה לבקבוקים, כוסות, קערות ואביזרים",
-      "חוסך מקום על השיש במטבח",
-      "מגש לאיסוף מים בתחתית"
-    ],
-    "link": "https://s.click.aliexpress.com/e/_c4kLQVKV",
-    "image": "images/bottle_rack.png"
-  },
-  {
-    "emoji": "👶",
-    "title": "מוניטור תינוק עם מצלמה ומסך 5 אינץ'",
-    "bullets": [
-      "מסך 5 אינץ' ומצלמה עם זום PTZ",
-      "חיישן טמפרטורה ו-8 שירי ערש",
-      "סוללה 3500mAh"
-    ],
-    "link": "https://s.click.aliexpress.com/e/_c4epgQYl",
-    "image": "images/baby_monitor.png"
-  },
-  {
-    "emoji": "🔥",
-    "title": "שמיכה חשמלית עם תרמוסטט אוטומטי",
-    "bullets": [
-      "חימום מהיר ואחיד לכל המיטה",
-      "תרמוסטט אוטומטי לשליטה בחום",
-      "מושלמת ללילות הקרים"
-    ],
-    "link": "https://s.click.aliexpress.com/e/_c2vuScG9",
-    "image": "images/week1/1005006997094664.jpg"
-  },
-  {
-    "emoji": "🗑️",
-    "title": "מחזיק שקית אשפה מתקפל",
-    "bullets": [
-      "מתקפל ומתאחסן בקלות",
-      "מקבע את השקית ליד השיש",
-      "נירוסטה עמידה"
-    ],
-    "link": "https://s.click.aliexpress.com/e/_c3oYM4wZ",
-    "image": "images/week1/1005013266022200.jpg"
-  },
-  {
-    "emoji": "📱",
-    "title": "מעמד טלפון לרכב מסתובב 360°",
-    "bullets": [
-      "מסתובב לכל כיוון",
-      "אחיזה יציבה בנסיעה",
-      "התקנה קלה"
-    ],
-    "link": "https://s.click.aliexpress.com/e/_c3SHD0WZ",
-    "image": "images/week1/1005013255405462.jpg"
-  },
-  {
-    "emoji": "👶",
-    "title": "ספר בד חושי בשחור-לבן",
-    "bullets": [
-      "ניגודיות גבוהה שמושכת את עיני התינוק",
-      "בד רך ובטוח",
-      "פיתוח ראייה והתפתחות מוקדמת"
-    ],
-    "link": "https://s.click.aliexpress.com/e/_c3dviKkH",
-    "image": "images/week1/1005007038433689.jpg"
-  },
-  {
-    "emoji": "💡",
-    "title": "תאורת לילה אלחוטית עם חיישן תנועה",
-    "bullets": [
-      "נדלקת לבד כשעוברים",
-      "נטענת ב-USB",
-      "נדבקת בקלות למגנט"
-    ],
-    "link": "https://s.click.aliexpress.com/e/_c3P4SgcN",
-    "image": "images/week1/1005006994791021.jpg"
-  },
-  {
-    "emoji": "🧤",
-    "title": "מחממי ידיים נטענים",
-    "bullets": [
-      "זוג מחממים בגודל כיס, אחד לכל יד",
-      "נטענים ולשימוש חוזר, בלי סוללות",
-      "מתנה מושלמת לחורף"
-    ],
-    "link": "https://s.click.aliexpress.com/e/_c3AAiiSp",
-    "image": "images/week1/1005013410873170.jpg"
-  },
-  {
-    "emoji": "🧼",
-    "title": "מתלה לכיור למטבח",
-    "bullets": [
-      "ספוג, סבון ומטלית במקום אחד",
-      "מתלה מובנה למגבת",
-      "הכיור נשאר מסודר ונקי"
-    ],
-    "link": "https://s.click.aliexpress.com/e/_c42L2mpf",
-    "image": "images/week1/1005009719153353.jpg"
-  },
-  {
-    "emoji": "🚗",
-    "title": "ספוג נגד אדים לשמשת הרכב",
-    "bullets": [
-      "מנקה אדים ולחות מהשמשה בשנייה",
-      "סופג חזק וניתן לשימוש חוזר",
-      "ראות טובה גם בבקרים גשומים"
-    ],
-    "link": "https://s.click.aliexpress.com/e/_c44ndGxb",
-    "image": "images/week1/1005010706788452.jpg"
-  },
-  {
-    "emoji": "🛁",
-    "title": "צעצועי אמבטיה בצורת ביצה",
-    "bullets": [
-      "אפרוח ופינגווין חמודים שמתיזים מים",
-      "הופכים את הרחצה למשחק",
-      "מתאימים לתינוקות ולילדים קטנים"
-    ],
-    "link": "https://s.click.aliexpress.com/e/_c326oPfX",
-    "image": "images/week1/1005006994722188.jpg"
-  },
-  {
-    "emoji": "🔦",
-    "title": "פנס עבודה נטען",
-    "bullets": [
-      "מגנט בבסיס וקרס לתלייה בכל מקום",
-      "מתקפל ומסתובב 360° לכל זווית",
-      "נטען ב-USB עם סוללה מובנית"
-    ],
-    "link": "https://s.click.aliexpress.com/e/_c45GLKit",
-    "image": "images/week1/1005008248066647.jpg"
-  },
-  {
-    "emoji": "🦶",
-    "title": "מחמם רגליים חשמלי",
-    "bullets": [
-      "כרית רכה ונעימה שמחממת את כפות הרגליים",
-      "מתחבר ל-USB ומתאים גם לשולחן העבודה",
-      "פתרון מושלם לערבי חורף קרים"
-    ],
-    "link": "https://s.click.aliexpress.com/e/_c3nSgLot",
-    "image": "images/week1/1005010228781758.jpg"
-  },
-  {
-    "emoji": "🧊",
-    "title": "מפרידים למדפי המקרר",
-    "bullets": [
-      "10 מחיצות שנצמדות למדף בלי כלים",
-      "בקבוקים ורטבים לא מתגלגלים",
-      "המקרר מסודר ויש יותר מקום"
-    ],
-    "link": "https://s.click.aliexpress.com/e/_c3DuDOOp",
-    "image": "images/week1/1005010348460371.jpg"
-  },
-  {
-    "emoji": "🧳",
-    "title": "ארגונית מתקפלת לתא המטען",
-    "bullets": [
-      "בד לבד חזק עם ידית נשיאה",
-      "תחתית שמונעת החלקה בנסיעה",
-      "מתקפלת כשלא צריך אותה"
-    ],
-    "link": "https://s.click.aliexpress.com/e/_c3SJFszX",
-    "image": "images/week1/1005010155346114.jpg"
-  },
-  {
-    "emoji": "✏️",
-    "title": "לוח כתיבה אלקטרוני לילדים",
-    "bullets": [
-      "כותבים ומוחקים בלחיצה אחת",
-      "בלי נייר, בלי עטים ובלי בלגן",
-      "קל לקחת לנסיעות ולמסעדות"
-    ],
-    "link": "https://s.click.aliexpress.com/e/_c2uw39FR",
-    "image": "images/week1/1005006904541521.jpg"
-  },
-  {
-    "emoji": "🔦",
-    "title": "פנס ראש נטען עם חיישן",
-    "bullets": [
-      "נדלק ונכבה בתנופת יד, בלי לגעת",
-      "אור רחב וחזק לעבודה, לטיולים ולריצה",
-      "נטען בכבל USB"
-    ],
-    "link": "https://s.click.aliexpress.com/e/_c3X4fekz",
-    "image": "images/week1/1005013031433620.jpg"
-  },
-  {
-    "emoji": "🧤",
-    "title": "כפפות חורף למסך מגע",
-    "bullets": [
-      "קצות אצבעות שמאפשרים להשתמש בטלפון עם הכפפות",
-      "סריגה רכה, עבה וחמה",
-      "מתאימות לגברים ולנשים"
-    ],
-    "link": "https://s.click.aliexpress.com/e/_c4EzcnpL",
-    "image": "images/week1/1005007171165319.jpg"
-  },
-  {
-    "emoji": "🧲",
-    "title": "10 קרסי מגנט חזקים",
-    "bullets": [
-      "נצמדים לכל משטח מתכת, מקרר, ארון ועוד",
-      "תולים מפתחות, כלים ומגבות בלי לקדוח",
-      "מתאימים למטבח, למשרד ולמוסך"
-    ],
-    "link": "https://s.click.aliexpress.com/e/_c4MyPatB",
-    "image": "images/week1/1005006904480915.jpg"
-  },
-  {
-    "emoji": "🚘",
-    "title": "מארגן לפער בין מושבי הרכב",
-    "bullets": [
-      "הטלפון והמפתחות לא נופלים בין המושב לקונסולה",
-      "כולל כיס אחסון לדברים קטנים",
-      "מתאים לרוב הרכבים"
-    ],
-    "link": "https://s.click.aliexpress.com/e/_c3cTJPSH",
-    "image": "images/week1/1005009045143799.jpg"
-  },
-  {
-    "emoji": "✂️",
-    "title": "מסרק ציפורניים חשמלי לתינוקות",
-    "bullets": [
-      "מקצר וממרק את הציפורניים בעדינות",
-      "קטן וקל לשימוש ביד אחת",
-      "מתאים לתינוקות וגם לילדים"
-    ],
-    "link": "https://s.click.aliexpress.com/e/_c4lzvBPP",
-    "image": "images/week1/1005007345617150.jpg"
-  },
-  {
-    "emoji": "✨",
-    "title": "תאורת לד לארון עם חיישן",
-    "bullets": [
-      "נדלקת לבד כשמתקרבים אליה",
-      "נדבקת בקלות מתחת למדף או בתוך ארון",
-      "זמינה במגוון אורכים"
-    ],
-    "link": "https://s.click.aliexpress.com/e/_c4r0b5Gh",
-    "image": "images/week1/1005007097101468.jpg"
-  },
-  {
-    "emoji": "🧦",
-    "title": "גרביים תרמיות לבית",
-    "bullets": [
-      "בד פרווה עבה וחם במיוחד",
-      "נעימות על הרצפה הקרה",
-      "מתאימות גם לשינה"
-    ],
-    "link": "https://s.click.aliexpress.com/e/_c3ps5D81",
-    "image": "images/week1/1005010285511429.jpg"
-  },
-  {
-    "emoji": "👖",
-    "title": "קולב מכנסיים רב-שכבתי",
-    "bullets": [
-      "תולה כמה מכנסיים או צעיפים בקולב אחד",
-      "חוסך המון מקום בארון",
-      "מתקפל ונוח לשימוש"
-    ],
-    "link": "https://s.click.aliexpress.com/e/_c2RFKoO1",
-    "image": "images/week1/1005010228874323.jpg"
-  },
-  {
-    "emoji": "🧹",
-    "title": "שואב אבק אלחוטי לרכב",
-    "bullets": [
-      "יניקה חזקה במכשיר קטן",
-      "נטען ב-USB וכולל ראשים לפינות ולחריצים",
-      "מתאים גם לבית ולמקלדת"
-    ],
-    "link": "https://s.click.aliexpress.com/e/_c3mD55a9",
-    "image": "images/week1/1005011939901900.jpg"
-  },
-  {
-    "emoji": "♨️",
-    "title": "כרית חימום חשמלית נטענת",
-    "bullets": [
-      "נטענת ומתחממת בלי מים רותחים",
-      "בד פרווה רך ונעים",
-      "מחממת ידיים, בטן וגב"
-    ],
-    "link": "https://s.click.aliexpress.com/e/_c3VlsHLr",
-    "image": "images/week1/1005008144760827.jpg"
-  },
-  {
-    "emoji": "💧",
-    "title": "שקיות סופגות לחות",
-    "bullets": [
-      "סופגות לחות ומונעות עובש בארון, ברכב ובבית",
-      "משנות צבע כשהן מלאות וניתן להשתמש שוב",
-      "בלי חשמל ובלי ריח"
-    ],
-    "link": "https://s.click.aliexpress.com/e/_c3koQUWp",
-    "image": "images/week1/1005010542794286.jpg"
-  }
+ {
+  "emoji": "🚗",
+  "title": "מגש אוכל ושתייה לרכב",
+  "bullets": [
+   "מגש נייד עם מקום לכוס",
+   "זרוע מתכווננת שמתחברת למחזיק הכוסות ברכב",
+   "כולל מחזיק צד, נוח לנסיעות ולארוחה בדרך"
+  ],
+  "link": "https://s.click.aliexpress.com/e/_c3OCvInb",
+  "image": "images/car_tray.png"
+ },
+ {
+  "emoji": "🧽",
+  "title": "ספוג קסם לניקוי אבנית מזכוכית – 10 יחידות",
+  "bullets": [
+   "מסיר אבנית וכתמי מים מדלתות מקלחת וחלונות",
+   "מתאים לחדר האמבטיה ולבית",
+   "לשימוש חוזר, וכולל 10 ספוגים בחבילה"
+  ],
+  "link": "https://s.click.aliexpress.com/e/_c3jAotw5",
+  "image": "images/limescale_sponge.png"
+ },
+ {
+  "emoji": "🧺",
+  "title": "מגש איסוף מים למכונת כביסה",
+  "bullets": [
+   "אוסף את המים בזמן ניקוי מסנן המכונה, בלי הצפה",
+   "מתאים גם לניקוי מוך וחפצים זרים מהמסנן",
+   "פתרון פשוט וחכם לחדר הכביסה"
+  ],
+  "link": "https://s.click.aliexpress.com/e/_c3hkat4v",
+  "image": "images/washer_tray.png"
+ },
+ {
+  "emoji": "🧅",
+  "title": "קוצץ מזון ידני לירקות, בצל ושום",
+  "bullets": [
+   "קוצץ ירקות, בצל, שום, תבלינים ואגוזים בקלות",
+   "הפעלה ידנית במשיכה, בלי חשמל",
+   "קערה שקופה, נוחה לשימוש ולניקוי"
+  ],
+  "link": "https://s.click.aliexpress.com/e/_c3miGCDX",
+  "image": "images/manual_chopper.png"
+ },
+ {
+  "emoji": "🧢",
+  "title": "מסגרת הגנה לכביסת כובעים – נגד עיוותים",
+  "bullets": [
+   "שומרת על צורת הכובע במכונת הכביסה",
+   "כולל שקית רשת לכביסה עדינה",
+   "חזקה ועמידה, מתאימה לכובעי מצחייה"
+  ],
+  "link": "https://s.click.aliexpress.com/e/_c34ODMsz",
+  "image": "images/cap_washer.png"
+ },
+ {
+  "emoji": "🧽",
+  "title": "ספוג לח להסרת אבק – לבית ולרכב",
+  "bullets": [
+   "מנקה אבק מחלונות, משטחים, מטבח ורכב",
+   "ספוג רך בצבעים שונים, אפשר לבחור כמות",
+   "שוטפים ומשתמשים שוב ושוב"
+  ],
+  "link": "https://s.click.aliexpress.com/e/_c3ravMFT",
+  "image": "images/duster_sponge.png"
+ },
+ {
+  "emoji": "🛸",
+  "title": "כדור צלחת מעופפת משנה צורה",
+  "bullets": [
+   "נדרכים עם הרגל – והצלחת קופצת ומשתנה לכדור",
+   "משחק אינטראקטיבי להורים וילדים",
+   "מתאים למשחק בחוץ, בגינה ובפארק"
+  ],
+  "link": "https://s.click.aliexpress.com/e/_c3WRdXY1",
+  "image": "images/flying_disc_ball.png"
+ },
+ {
+  "emoji": "🎯",
+  "title": "משחק אתגר מקלות נופלים לילדים",
+  "bullets": [
+   "תופסים את המקל לפני שהוא נופל – מאמן תגובה ומהירות ידיים",
+   "משחק אינטראקטיבי להורה וילד",
+   "צעצוע חינוכי ומהנה לבית"
+  ],
+  "link": "https://s.click.aliexpress.com/e/_c3IQXa6D",
+  "image": "images/falling_sticks.png"
+ },
+ {
+  "emoji": "🍼",
+  "title": "משאבת חלב ניידת ללא ידיים",
+  "bullets": [
+   "שקטה, קלת משקל ונוחה לשימוש",
+   "תצוגת לד, 4 מצבים ו-36 רמות עוצמה",
+   "ללא צורך בידיים – אפשר להמשיך בשגרה"
+  ],
+  "link": "https://s.click.aliexpress.com/e/_c3nyiv7X",
+  "image": "images/breast_pump.png"
+ },
+ {
+  "emoji": "🍼",
+  "title": "מתלה לייבוש בקבוקי תינוקות רב שכבתי",
+  "bullets": [
+   "קיבולת גדולה לבקבוקים, כוסות, קערות ואביזרים",
+   "חוסך מקום על השיש במטבח",
+   "מגש לאיסוף מים בתחתית"
+  ],
+  "link": "https://s.click.aliexpress.com/e/_c4kLQVKV",
+  "image": "images/bottle_rack.png"
+ },
+ {
+  "emoji": "👶",
+  "title": "מוניטור תינוק עם מצלמה ומסך 5 אינץ'",
+  "bullets": [
+   "מסך 5 אינץ' ומצלמה עם זום PTZ",
+   "חיישן טמפרטורה ו-8 שירי ערש",
+   "סוללה 3500mAh"
+  ],
+  "link": "https://s.click.aliexpress.com/e/_c4epgQYl",
+  "image": "images/baby_monitor.png"
+ },
+ {
+  "emoji": "🔥",
+  "title": "שמיכה חשמלית עם תרמוסטט אוטומטי",
+  "bullets": [
+   "חימום מהיר ואחיד לכל המיטה",
+   "תרמוסטט אוטומטי לשליטה בחום",
+   "מושלמת ללילות הקרים"
+  ],
+  "link": "https://s.click.aliexpress.com/e/_c2vuScG9",
+  "image": "images/week1/1005006997094664.jpg"
+ },
+ {
+  "emoji": "🗑️",
+  "title": "מחזיק שקית אשפה מתקפל",
+  "bullets": [
+   "מתקפל ומתאחסן בקלות",
+   "מקבע את השקית ליד השיש",
+   "נירוסטה עמידה"
+  ],
+  "link": "https://s.click.aliexpress.com/e/_c3oYM4wZ",
+  "image": "images/week1/1005013266022200.jpg"
+ },
+ {
+  "emoji": "📱",
+  "title": "מעמד טלפון לרכב מסתובב 360°",
+  "bullets": [
+   "מסתובב לכל כיוון",
+   "אחיזה יציבה בנסיעה",
+   "התקנה קלה"
+  ],
+  "link": "https://s.click.aliexpress.com/e/_c3SHD0WZ",
+  "image": "images/week1/1005013255405462.jpg"
+ },
+ {
+  "emoji": "👶",
+  "title": "ספר בד חושי בשחור-לבן",
+  "bullets": [
+   "ניגודיות גבוהה שמושכת את עיני התינוק",
+   "בד רך ובטוח",
+   "פיתוח ראייה והתפתחות מוקדמת"
+  ],
+  "link": "https://s.click.aliexpress.com/e/_c3dviKkH",
+  "image": "images/week1/1005007038433689.jpg"
+ },
+ {
+  "emoji": "💡",
+  "title": "תאורת לילה אלחוטית עם חיישן תנועה",
+  "bullets": [
+   "נדלקת לבד כשעוברים",
+   "נטענת ב-USB",
+   "נדבקת בקלות למגנט"
+  ],
+  "link": "https://s.click.aliexpress.com/e/_c3P4SgcN",
+  "image": "images/week1/1005006994791021.jpg"
+ },
+ {
+  "emoji": "🧤",
+  "title": "מחממי ידיים נטענים",
+  "bullets": [
+   "זוג מחממים בגודל כיס, אחד לכל יד",
+   "נטענים ולשימוש חוזר, בלי סוללות",
+   "מתנה מושלמת לחורף"
+  ],
+  "link": "https://s.click.aliexpress.com/e/_c3AAiiSp",
+  "image": "images/week1/1005013410873170.jpg"
+ },
+ {
+  "emoji": "🧼",
+  "title": "מתלה לכיור למטבח",
+  "bullets": [
+   "ספוג, סבון ומטלית במקום אחד",
+   "מתלה מובנה למגבת",
+   "הכיור נשאר מסודר ונקי"
+  ],
+  "link": "https://s.click.aliexpress.com/e/_c42L2mpf",
+  "image": "images/week1/1005009719153353.jpg"
+ },
+ {
+  "emoji": "🚗",
+  "title": "ספוג נגד אדים לשמשת הרכב",
+  "bullets": [
+   "מנקה אדים ולחות מהשמשה בשנייה",
+   "סופג חזק וניתן לשימוש חוזר",
+   "ראות טובה גם בבקרים גשומים"
+  ],
+  "link": "https://s.click.aliexpress.com/e/_c44ndGxb",
+  "image": "images/week1/1005010706788452.jpg"
+ },
+ {
+  "emoji": "🛁",
+  "title": "צעצועי אמבטיה בצורת ביצה",
+  "bullets": [
+   "אפרוח ופינגווין חמודים שמתיזים מים",
+   "הופכים את הרחצה למשחק",
+   "מתאימים לתינוקות ולילדים קטנים"
+  ],
+  "link": "https://s.click.aliexpress.com/e/_c326oPfX",
+  "image": "images/week1/1005006994722188.jpg"
+ },
+ {
+  "emoji": "🔦",
+  "title": "פנס עבודה נטען",
+  "bullets": [
+   "מגנט בבסיס וקרס לתלייה בכל מקום",
+   "מתקפל ומסתובב 360° לכל זווית",
+   "נטען ב-USB עם סוללה מובנית"
+  ],
+  "link": "https://s.click.aliexpress.com/e/_c45GLKit",
+  "image": "images/week1/1005008248066647.jpg"
+ },
+ {
+  "emoji": "🦶",
+  "title": "מחמם רגליים חשמלי",
+  "bullets": [
+   "כרית רכה ונעימה שמחממת את כפות הרגליים",
+   "מתחבר ל-USB ומתאים גם לשולחן העבודה",
+   "פתרון מושלם לערבי חורף קרים"
+  ],
+  "link": "https://s.click.aliexpress.com/e/_c3nSgLot",
+  "image": "images/week1/1005010228781758.jpg"
+ },
+ {
+  "emoji": "🧊",
+  "title": "מפרידים למדפי המקרר",
+  "bullets": [
+   "10 מחיצות שנצמדות למדף בלי כלים",
+   "בקבוקים ורטבים לא מתגלגלים",
+   "המקרר מסודר ויש יותר מקום"
+  ],
+  "link": "https://s.click.aliexpress.com/e/_c3DuDOOp",
+  "image": "images/week1/1005010348460371.jpg"
+ },
+ {
+  "emoji": "🧳",
+  "title": "ארגונית מתקפלת לתא המטען",
+  "bullets": [
+   "בד לבד חזק עם ידית נשיאה",
+   "תחתית שמונעת החלקה בנסיעה",
+   "מתקפלת כשלא צריך אותה"
+  ],
+  "link": "https://s.click.aliexpress.com/e/_c3SJFszX",
+  "image": "images/week1/1005010155346114.jpg"
+ },
+ {
+  "emoji": "✏️",
+  "title": "לוח כתיבה אלקטרוני לילדים",
+  "bullets": [
+   "כותבים ומוחקים בלחיצה אחת",
+   "בלי נייר, בלי עטים ובלי בלגן",
+   "קל לקחת לנסיעות ולמסעדות"
+  ],
+  "link": "https://s.click.aliexpress.com/e/_c2uw39FR",
+  "image": "images/week1/1005006904541521.jpg"
+ },
+ {
+  "emoji": "🔦",
+  "title": "פנס ראש נטען עם חיישן",
+  "bullets": [
+   "נדלק ונכבה בתנופת יד, בלי לגעת",
+   "אור רחב וחזק לעבודה, לטיולים ולריצה",
+   "נטען בכבל USB"
+  ],
+  "link": "https://s.click.aliexpress.com/e/_c3X4fekz",
+  "image": "images/week1/1005013031433620.jpg"
+ },
+ {
+  "emoji": "🧤",
+  "title": "כפפות חורף למסך מגע",
+  "bullets": [
+   "קצות אצבעות שמאפשרים להשתמש בטלפון עם הכפפות",
+   "סריגה רכה, עבה וחמה",
+   "מתאימות לגברים ולנשים"
+  ],
+  "link": "https://s.click.aliexpress.com/e/_c4EzcnpL",
+  "image": "images/week1/1005007171165319.jpg"
+ },
+ {
+  "emoji": "🧲",
+  "title": "10 קרסי מגנט חזקים",
+  "bullets": [
+   "נצמדים לכל משטח מתכת, מקרר, ארון ועוד",
+   "תולים מפתחות, כלים ומגבות בלי לקדוח",
+   "מתאימים למטבח, למשרד ולמוסך"
+  ],
+  "link": "https://s.click.aliexpress.com/e/_c4MyPatB",
+  "image": "images/week1/1005006904480915.jpg"
+ },
+ {
+  "emoji": "🚘",
+  "title": "מארגן לפער בין מושבי הרכב",
+  "bullets": [
+   "הטלפון והמפתחות לא נופלים בין המושב לקונסולה",
+   "כולל כיס אחסון לדברים קטנים",
+   "מתאים לרוב הרכבים"
+  ],
+  "link": "https://s.click.aliexpress.com/e/_c3cTJPSH",
+  "image": "images/week1/1005009045143799.jpg"
+ },
+ {
+  "emoji": "✂️",
+  "title": "מסרק ציפורניים חשמלי לתינוקות",
+  "bullets": [
+   "מקצר וממרק את הציפורניים בעדינות",
+   "קטן וקל לשימוש ביד אחת",
+   "מתאים לתינוקות וגם לילדים"
+  ],
+  "link": "https://s.click.aliexpress.com/e/_c4lzvBPP",
+  "image": "images/week1/1005007345617150.jpg"
+ },
+ {
+  "emoji": "✨",
+  "title": "תאורת לד לארון עם חיישן",
+  "bullets": [
+   "נדלקת לבד כשמתקרבים אליה",
+   "נדבקת בקלות מתחת למדף או בתוך ארון",
+   "זמינה במגוון אורכים"
+  ],
+  "link": "https://s.click.aliexpress.com/e/_c4r0b5Gh",
+  "image": "images/week1/1005007097101468.jpg"
+ },
+ {
+  "emoji": "🧦",
+  "title": "גרביים תרמיות לבית",
+  "bullets": [
+   "בד פרווה עבה וחם במיוחד",
+   "נעימות על הרצפה הקרה",
+   "מתאימות גם לשינה"
+  ],
+  "link": "https://s.click.aliexpress.com/e/_c3ps5D81",
+  "image": "images/week1/1005010285511429.jpg"
+ },
+ {
+  "emoji": "👖",
+  "title": "קולב מכנסיים רב-שכבתי",
+  "bullets": [
+   "תולה כמה מכנסיים או צעיפים בקולב אחד",
+   "חוסך המון מקום בארון",
+   "מתקפל ונוח לשימוש"
+  ],
+  "link": "https://s.click.aliexpress.com/e/_c2RFKoO1",
+  "image": "images/week1/1005010228874323.jpg"
+ },
+ {
+  "emoji": "🧹",
+  "title": "שואב אבק אלחוטי לרכב",
+  "bullets": [
+   "יניקה חזקה במכשיר קטן",
+   "נטען ב-USB וכולל ראשים לפינות ולחריצים",
+   "מתאים גם לבית ולמקלדת"
+  ],
+  "link": "https://s.click.aliexpress.com/e/_c3mD55a9",
+  "image": "images/week1/1005011939901900.jpg"
+ },
+ {
+  "emoji": "♨️",
+  "title": "כרית חימום חשמלית נטענת",
+  "bullets": [
+   "נטענת ומתחממת בלי מים רותחים",
+   "בד פרווה רך ונעים",
+   "מחממת ידיים, בטן וגב"
+  ],
+  "link": "https://s.click.aliexpress.com/e/_c3VlsHLr",
+  "image": "images/week1/1005008144760827.jpg"
+ },
+ {
+  "emoji": "💧",
+  "title": "שקיות סופגות לחות",
+  "bullets": [
+   "סופגות לחות ומונעות עובש בארון, ברכב ובבית",
+   "משנות צבע כשהן מלאות וניתן להשתמש שוב",
+   "בלי חשמל ובלי ריח"
+  ],
+  "link": "https://s.click.aliexpress.com/e/_c3koQUWp",
+  "image": "images/week1/1005010542794286.jpg"
+ },
+ {
+  "emoji": "🔥",
+  "title": "כרית חימום חשמלית לגב ולרגליים",
+  "bullets": [
+   "10 רמות חום לבחירה",
+   "שלט נוח לשליטה בטמפרטורה",
+   "נעימה לגב, לבטן ולרגליים בערבים קרים"
+  ],
+  "link": "https://s.click.aliexpress.com/e/_c3xnij90",
+  "image": "images/week2/1005010587857973.jpg"
+ },
+ {
+  "emoji": "💇",
+  "title": "מתקן קיר למייבש שיער",
+  "bullets": [
+   "מחזיק את המייבש על הקיר",
+   "חוסך מקום בארון ובשיש",
+   "מסדר את חדר האמבטיה"
+  ],
+  "link": "https://s.click.aliexpress.com/e/_c2uwq0EI",
+  "image": "images/week2/1005013255565563.jpg"
+ },
+ {
+  "emoji": "🧄",
+  "title": "קוצץ שום וירקות ידני",
+  "bullets": [
+   "מושכים בחוט וקוצצים תוך שניות",
+   "בלי חשמל וקל לניקוי",
+   "מתאים לשום, בצל ועשבי תיבול"
+  ],
+  "link": "https://s.click.aliexpress.com/e/_c4sQA4oi",
+  "image": "images/week2/1005010332310678.jpg"
+ },
+ {
+  "emoji": "🚗",
+  "title": "פח אשפה לדלת הרכב",
+  "bullets": [
+   "תולים בדלת, בשביל מפיות ואשפה",
+   "סיליקון עמיד וקל לניקוי",
+   "דש עליון שמסתיר את האשפה"
+  ],
+  "link": "https://s.click.aliexpress.com/e/_c2QOjX7c",
+  "image": "images/week2/1005007170003074.jpg"
+ },
+ {
+  "emoji": "🎣",
+  "title": "משחק דיג מגנטי מעץ",
+  "bullets": [
+   "חכה מגנטית שתופסת דגים מעץ",
+   "מפתח קואורדינציה בין יד לעין",
+   "מתאים לגיל הרך"
+  ],
+  "link": "https://s.click.aliexpress.com/e/_c4LujVvY",
+  "image": "images/week2/1005007171036530.jpg"
+ },
+ {
+  "emoji": "💻",
+  "title": "מעמד מתקפל לטלפון, טאבלט ולפטופ",
+  "bullets": [
+   "מתקפל ונכנס לתיק",
+   "מתאים למכשירים בגדלים שונים",
+   "אלומיניום חזק ועמיד"
+  ],
+  "link": "https://s.click.aliexpress.com/e/_c4FCUMYi",
+  "image": "images/week2/1005009916289049.jpg"
+ },
+ {
+  "emoji": "🐱",
+  "title": "צעצוע חתולים תלוי על הדלת",
+  "bullets": [
+   "מתלה על הדלת עם חוט משחק",
+   "מעודד חתולים לשחק לבד",
+   "אוטומטי ונטען"
+  ],
+  "link": "https://s.click.aliexpress.com/e/_c3agpcEO",
+  "image": "images/week2/1005013255325643.jpg"
+ },
+ {
+  "emoji": "🌧️",
+  "title": "כיסויי נעליים נגד גשם",
+  "bullets": [
+   "סיליקון גמיש שנמתח על הנעל",
+   "מגן על הנעליים מבוץ ומשלוליות",
+   "ניתן לשימוש חוזר וקל לנשיאה"
+  ],
+  "link": "https://s.click.aliexpress.com/e/_c3eEc5gO",
+  "image": "images/week2/1005007306843013.jpg"
+ },
+ {
+  "emoji": "🩴",
+  "title": "מתלה לכפכפים בחדר האמבטיה",
+  "bullets": [
+   "תולים כפכפים ונעלי בית על הקיר",
+   "עיצוב חמוד ומשעשע",
+   "הרצפה נשארת מסודרת ויבשה"
+  ],
+  "link": "https://s.click.aliexpress.com/e/_c44InICS",
+  "image": "images/week2/1005013266054337.jpg"
+ },
+ {
+  "emoji": "🫒",
+  "title": "בקבוק ריסוס שמן למטבח",
+  "bullets": [
+   "שכבה דקה של שמן בלי לשפוך",
+   "מתאים לאייר פרייר ולסלטים",
+   "נפח לבחירה: 200, 300 או 500 מ״ל"
+  ],
+  "link": "https://s.click.aliexpress.com/e/_c3KzQaG2",
+  "image": "images/week2/1005009384437830.jpg"
+ },
+ {
+  "emoji": "🛞",
+  "title": "משאבת אוויר אלחוטית לרכב",
+  "bullets": [
+   "מנפחת צמיגים בלי חיבור לחשמל",
+   "מסך דיגיטלי שמציג את הלחץ",
+   "מתאימה גם לאופניים ולכדורים"
+  ],
+  "link": "https://s.click.aliexpress.com/e/_c2uTp8OI",
+  "image": "images/week2/1005011624712697.jpg"
+ },
+ {
+  "emoji": "🍽️",
+  "title": "צלחת סיליקון עם הצמדה לשולחן",
+  "bullets": [
+   "בסיס יניקה שנצמד לשולחן",
+   "מחולקת לתאים",
+   "סיליקון נטול BPA"
+  ],
+  "link": "https://s.click.aliexpress.com/e/_c3mZ4Ugi",
+  "image": "images/week2/1005006973141366.jpg"
+ },
+ {
+  "emoji": "🐰",
+  "title": "מעמד שולחני לטלפון בצורת ארנב",
+  "bullets": [
+   "גובה מתכוונן",
+   "עיצוב חמוד לשולחן",
+   "מתאים לצפייה ולשיחות וידאו"
+  ],
+  "link": "https://s.click.aliexpress.com/e/_c3xWjLoO",
+  "image": "images/week2/1005010332393432.jpg"
+ },
+ {
+  "emoji": "🐾",
+  "title": "כפפת ניקוי לשערות חיות",
+  "bullets": [
+   "מנקה שערות מהספה ומהבגדים",
+   "שימוש חוזר, בלי דבק",
+   "שני צדדים לניקוי"
+  ],
+  "link": "https://s.click.aliexpress.com/e/_c3Nmb6ae",
+  "image": "images/week2/1005009054932666.jpg"
+ },
+ {
+  "emoji": "☔",
+  "title": "מטרייה אוטומטית עמידה לרוח",
+  "bullets": [
+   "פתיחה וסגירה אוטומטית בלחיצה",
+   "בד כפול שעמיד גם ברוח חזקה",
+   "מתקפלת ונכנסת בקלות לתיק"
+  ],
+  "link": "https://s.click.aliexpress.com/e/_c3qUUWpy",
+  "image": "images/week2/1005005793713792.jpg"
+ },
+ {
+  "emoji": "👟",
+  "title": "מתלה לייבוש נעליים",
+  "bullets": [
+   "תולים על מוט ומייבשים נעליים באוויר",
+   "נירוסטה עמידה",
+   "פתרון מעולה לחורף הרטוב"
+  ],
+  "link": "https://s.click.aliexpress.com/e/_c4qmzC0w",
+  "image": "images/week2/1005013255575138.jpg"
+ },
+ {
+  "emoji": "🍳",
+  "title": "תבנית חביתה למיקרוגל",
+  "bullets": [
+   "מכינים חביתה במיקרוגל בכמה דקות",
+   "קלה לניקוי",
+   "מתקפלת ותופסת מעט מקום"
+  ],
+  "link": "https://s.click.aliexpress.com/e/_c4bo8mLo",
+  "image": "images/week2/1005013551027025.jpg"
+ },
+ {
+  "emoji": "💺",
+  "title": "כרית ישיבה ג'ל מאווררת",
+  "bullets": [
+   "מבנה חלת דבש שמאפשר זרימת אוויר",
+   "נוחה בנסיעות ארוכות ובעבודה",
+   "נעימה גם בימים חמים"
+  ],
+  "link": "https://s.click.aliexpress.com/e/_c4TGlR8I",
+  "image": "images/week2/1005012591435821.jpg"
+ },
+ {
+  "emoji": "🧒",
+  "title": "מגני פינות שקופים לרהיטים",
+  "bullets": [
+   "מגנים על הראש של הילדים מפינות חדות",
+   "שקופים ולא בולטים",
+   "קל להתקין"
+  ],
+  "link": "https://s.click.aliexpress.com/e/_c41wsyd8",
+  "image": "images/week2/1005010285428690.jpg"
+ },
+ {
+  "emoji": "✨",
+  "title": "מקרן כוכבים לתקרת הרכב",
+  "bullets": [
+   "אור כוכבים אדום בתקרת הרכב",
+   "מתחבר ליציאת USB",
+   "יוצר אווירה בנסיעות לילה"
+  ],
+  "link": "https://s.click.aliexpress.com/e/_c3p5c5Si",
+  "image": "images/week2/1005012742966786.jpg"
+ },
+ {
+  "emoji": "🧣",
+  "title": "צעיף קטיפה חם לצוואר",
+  "bullets": [
+   "בד פרוותי רך וחם",
+   "קצר ונוח, נשאר במקום",
+   "במגוון צבעים"
+  ],
+  "link": "https://s.click.aliexpress.com/e/_c4eEh0ee",
+  "image": "images/week2/1005010422131684.jpg"
+ },
+ {
+  "emoji": "🧺",
+  "title": "ספוג לכביסה שאוסף שערות",
+  "bullets": [
+   "זורקים למכונה יחד עם הבגדים",
+   "אוסף שערות חיות וסיבים",
+   "ניתן לשימוש חוזר"
+  ],
+  "link": "https://s.click.aliexpress.com/e/_c3cFXynC",
+  "image": "images/week2/1005010530074429.jpg"
+ },
+ {
+  "emoji": "🥄",
+  "title": "סט מריות סיליקון קטנות",
+  "bullets": [
+   "סיליקון עמיד בחום",
+   "קטנות ומדויקות לקערות ולצנצנות",
+   "לא שורטות כלים"
+  ],
+  "link": "https://s.click.aliexpress.com/e/_c4LQzLFU",
+  "image": "images/week2/1005007630088501.jpg"
+ },
+ {
+  "emoji": "🎒",
+  "title": "תיק אוכל מבודד לילדים",
+  "bullets": [
+   "שומר על האוכל קר או חם",
+   "עיצובים חמודים",
+   "קל לניקוי"
+  ],
+  "link": "https://s.click.aliexpress.com/e/_c4aYkf1u",
+  "image": "images/week2/1005006678299070.jpg"
+ },
+ {
+  "emoji": "💡",
+  "title": "פס לד נדלק במגע",
+  "bullets": [
+   "אור חם ורציף בלי נקודות",
+   "מתחבר ל-USB ומעמעמים בנגיעה",
+   "מדביקים על מדף, ארון או מיטה"
+  ],
+  "link": "https://s.click.aliexpress.com/e/_c3ipYw0K",
+  "image": "images/week2/1005011742833890.jpg"
+ }
 ]
