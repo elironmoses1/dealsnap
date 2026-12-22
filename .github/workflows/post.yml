@@ -69,9 +69,11 @@ jobs:
         run: |
           export DEBIAN_FRONTEND=noninteractive NEEDRESTART_MODE=a; sudo -E apt-get update -qq && sudo -E apt-get install -y -qq -o Dpkg::Options::=--force-confold ffmpeg fonts-dejavu-core libfribidi0 libraqm0 >/dev/null
           pip install pillow -q
+          python3 pick_reel.py
           python3 post_reel.py --make-only
-          git add reels
-          git diff --cached --quiet || (git commit -m "reel" && git pull --rebase -q && git push)
+          git add reels state.json
+          git config user.name dealsnap-bot; git config user.email bot@users.noreply.github.com
+          git diff --cached --quiet || (git commit -m "reel" && for i in 1 2 3 4; do git pull --rebase -q && git push && break; sleep 5; done)
           sleep 15
           python3 post_reel.py
       - name: Alert on failure
