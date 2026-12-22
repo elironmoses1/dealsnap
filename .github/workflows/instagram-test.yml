@@ -1,4 +1,6 @@
 name: Instagram test post
+permissions:
+  contents: write
 on:
   workflow_dispatch:
     inputs:
@@ -14,4 +16,10 @@ jobs:
         env:
           INSTAGRAM_ACCESS_TOKEN: ${{ secrets.INSTAGRAM_ACCESS_TOKEN }}
           IG_USER_ID: "17841470374990686"
-        run: python3 post_to_instagram.py --only ${{ github.event.inputs.index }}
+        run: |
+          pip install pillow -q
+          python3 post_to_instagram.py --dry-run --only ${{ github.event.inputs.index }} > /dev/null 2>&1 || true
+          git config user.name dealsnap-bot; git config user.email bot@users.noreply.github.com
+          git add images/ig; git diff --cached --quiet || (git commit -qm ig-img && git pull --rebase -q && git push -q)
+          sleep 10
+          python3 post_to_instagram.py --only ${{ github.event.inputs.index }}
